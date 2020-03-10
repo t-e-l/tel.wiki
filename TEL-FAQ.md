@@ -1,0 +1,24 @@
+# FAQ
+### please read carefully before asking any questions!
+
+## Installation:
+- backup your Termux data
+- remove Termux and all of its addons. Most addons are not launchable. Do not blame TEL if you forgot to uninstall an addon!
+- TEL and addons [here](https://t-e-l.github.io/)
+- grant internet permissions for TEL
+- start TEL and follow setup instructions
+- restart TEL to finish the setup
+- if the layout does not look like the screenshot, please run `byobu-enable` again and restart
+## App launcher:
+- TEL uses a [modified](https://github.com/t-e-l/tel-app-launcher) app-launcher [script](https://github.com/Neo-Oli/termux-app-launcher). TEL should create and update `.apps` and `.app_names` files automatically. You can also use `tel-applist` to create it manually.
+- use `app` to get an interactive list of your apps, or `app [name]` to launch one app directly.
+
+## Layout:
+- layout is powered by [byobu](https://help.ubuntu.com/community/Byobu) and [tmux](https://wiki.ubuntuusers.de/tmux/)
+- please read their documentation carefully before asking questions
+- if a layout or hotkey bug occurs,it is probably caused by byobu or tmux!
+## Updating TEL:
+- to update and re-run the setup, hit `tel-setup`
+- after you installed a TEL update apk, you should always use `tel-setup` again to setup all updates properly!
+- I hope we can simplify this process in the future
+## 
