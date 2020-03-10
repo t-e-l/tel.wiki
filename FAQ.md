@@ -1,4 +1,3 @@
-# FAQ
 ### please read carefully before asking any questions!
 
 ## Installation:
