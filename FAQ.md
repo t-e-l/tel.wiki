@@ -3,7 +3,7 @@
 ## Installation:
 - backup your Termux data
 - remove Termux and all of its addons. Most addons are not launchable. Do not blame TEL if you forgot to uninstall an addon!
-- TEL and addons [here](https://t-e-l.github.io/)
+- download TEL and addons [here](https://t-e-l.github.io/)
 - grant internet permissions for TEL
 - start TEL and follow setup instructions
 - restart TEL to finish the setup
