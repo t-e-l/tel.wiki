@@ -8,6 +8,13 @@
 - start TEL and follow setup instructions
 - restart TEL to finish the setup
 - if the layout does not look like the screenshot, please run `byobu-enable` again and restart
+
+## Parse Error:
+- TEL needs min. android 7
+- make sure you removed Termux and all addons
+- reboot and try again
+- if it still does not work I probably can not help you! Please create a new issue with your log.
+
 ## App launcher:
 - TEL uses a [modified](https://github.com/t-e-l/tel-app-launcher) app-launcher [script](https://github.com/Neo-Oli/termux-app-launcher). TEL should create and update `.apps` and `.app_names` files automatically. You can also use `tel-applist` to create it manually.
 - use `app` to get an interactive list of your apps, or `app [name]` to launch one app directly.
@@ -20,4 +27,3 @@
 - to update and re-run the setup, hit `tel-setup`
 - after you installed a TEL update apk, you should always use `tel-setup` again to setup all updates properly!
 - I hope we can simplify this process in the future
-## 
