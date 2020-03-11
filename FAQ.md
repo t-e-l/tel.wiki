@@ -23,7 +23,12 @@
 - layout is powered by [byobu](https://help.ubuntu.com/community/Byobu) and [tmux](https://wiki.ubuntuusers.de/tmux/)
 - please read their documentation carefully before asking questions
 - if a layout or hotkey bug occurs,it is probably caused by byobu or tmux!
+
 ## Updating TEL:
 - to update and re-run the setup, hit `tel-setup`
 - after you installed a TEL update apk, you should always use `tel-setup` again to setup all updates properly!
 - I hope we can simplify this process in the future
+
+## Status:
+- all scripts placed in `.tel/status_scripts/active/` get executed by the status script
+- you can configure layout and color in `.tel/config.sh`
