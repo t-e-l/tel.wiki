@@ -3,12 +3,19 @@
 ## Installation:
 - backup your Termux data
 - remove Termux and all of its addons. Most addons are not launchable. Do not blame TEL if you forgot to uninstall an addon!
-- download TEL and addons [here](https://t-e-l.github.io/)
+- download TEL [here](https://t-e-l.github.io/)
 - grant internet permissions for TEL
 - start TEL and follow setup instructions
 - restart TEL to finish the setup
 - if the layout does not look like the screenshot, please run `byobu-enable` again and restart
 
+## Addons:
+- TEL:API: Access Android and Chrome hardware features.
+- TEL:Boot: Run script(s) when your device boots.
+- TEL:Float: Run TEL in a floating window.
+- TEL:Styling: Have color schemes and powerline-ready fonts customize the appearance of the TEL terminal.
+- TEL:Tasker:An easy way to call Termux executables from Tasker and compatible apps.
+- TEL:Widget: Start small scriptlets from the home screen.
 ## Parse Error:
 - TEL needs min. android 7
 - make sure you removed Termux and all addons
