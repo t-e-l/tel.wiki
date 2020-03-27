@@ -1,5 +1,12 @@
 ### please read carefully before asking any questions!
 
+
+## TEL is:
+- a Termux based launcher for experts
+- very powerful and customizable if you know how
+- not easy to use if you are not familiar with Termux
+- not and will never be a replacement for T-UI or tuie!
+
 ## Installation:
 - backup your Termux data
 - remove Termux and all of its addons. Most addons are not launchable. Do not blame TEL if you forgot to uninstall an addon!
