@@ -21,7 +21,7 @@
 - TEL:Boot: Run script(s) when your device boots.
 - TEL:Float: Run TEL in a floating window.
 - TEL:Styling: Have color schemes and powerline-ready fonts customize the appearance of the TEL terminal.
-- TEL:Tasker:An easy way to call Termux executables from Tasker and compatible apps.
+- TEL:Tasker:An easy way to call TEL executables from Tasker and compatible apps.
 - TEL:Widget: Start small scriptlets from the home screen.
 ## Parse Error:
 - TEL needs min. android 7
