@@ -5,7 +5,8 @@
 - a Termux based launcher for experts
 - very powerful and customizable if you know how
 - not easy to use if you are not familiar with Termux
-- not and will never be a replacement for T-UI or tuie!
+- not related to T-UI
+- not a replacement for T-UI or tuie!
 
 ## Installation:
 - backup your Termux data
