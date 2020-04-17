@@ -12,6 +12,7 @@
 - backup your Termux data
 - remove Termux and all of its addons. Most addons are not launchable. Do not blame TEL if you forgot to uninstall an addon!
 - download TEL [here](https://t-e-l.github.io/)
+- it is recommended to instal TEL:API addon for notification and storage access!
 - grant internet permissions for TEL
 - start TEL and follow setup instructions
 - restart TEL to finish the setup
@@ -30,6 +31,10 @@
 - reboot and try again
 - if it still does not work I probably can not help you! Please create a new issue with your log.
 
+## "check termux-api permissions"
+- you need to install TEL:API addon to use notification and storage status scripts
+
+- run `termux-setup-storage` to grant storage access
 ## App launcher:
 - TEL uses a [modified](https://github.com/t-e-l/tel-app-launcher) app-launcher [script](https://github.com/Neo-Oli/termux-app-launcher). TEL should create and update `.apps` and `.app_names` files automatically. You can also use `tel-applist` to create it manually.
 - use `app` to get an interactive list of your apps, or `app [name]` to launch one app directly.
