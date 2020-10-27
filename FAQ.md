@@ -9,14 +9,14 @@
 - not a replacement for T-UI or tuie!
 
 ## Installation:
-- backup your Termux data
+- If migrating from Termux - backup your Termux data. If already running TEL you can use tel-backup.
 - remove Termux and all of its addons. Most addons are not launchable. Do not blame TEL if you forgot to uninstall an addon!
 - download TEL [here](https://t-e-l.github.io/)
-- it is recommended to instal TEL:API addon for notification and storage access!
+- The TEL:API app is required for many features!
 - grant internet permissions for TEL
 - start TEL and follow setup instructions
 - restart TEL to finish the setup
-- if the layout does not look like the screenshot, please run `byobu-enable` again and restart
+- you may wish to run termux-setup-storage to allow access to certain features and link your devices internal storage to TEL's filesystem
 
 ## Addons:
 - TEL:API: Access Android and Chrome hardware features.
@@ -25,9 +25,10 @@
 - TEL:Styling: Have color schemes and powerline-ready fonts customize the appearance of the TEL terminal.
 - TEL:Tasker:An easy way to call TEL executables from Tasker and compatible apps.
 - TEL:Widget: Start small scriptlets from the home screen.
+
 ## Parse Error:
 - TEL needs min. android 7
-- make sure you removed Termux and all addons
+- make sure you removed Termux and all addons!
 - reboot and try again
 - if it still does not work I probably can not help you! Please create a new issue with your log.
 
